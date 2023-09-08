@@ -121,21 +121,29 @@ At the start of each iteration, the project pland and project requirements are r
 
 ## Milestones
 <table role="table">
-<thead>
-<tr>
-<th align="center">Iteration</th>
-<th>Milestone</th>
-</tr>
-</thead>
+    <thead>
+        <tr>
+          <th align="center">Iteration</th>
+          <th>Milestone</th>
+        </tr>
+    </thead>
 <tbody>
-<tr>
-<td align="center">1</td>
-<td>Application displays a list of active polls and allows voting on each poll.</td>
-</tr>
-<tr>
-<td align="center"></td>
-<td>Application shows total "votes" for each choice in a poll. The results are persistent across restarts.</td>
-</tr>
+    <tr>
+        <td align="center">1</td>
+        <td>Application displays a list of active polls and allows voting on each poll.</td>
+    </tr>
+    <tr>
+        <td align="center"></td>
+        <td>Application shows total "votes" for each choice in a poll. The results are persistent across restarts.</td>
+    </tr>
+    <tr>
+        <td align="center">2</td>
+        <td>Application will have end date for voting where user can't vote that polls if date is up.</td>
+    </tr>
+   <tr>
+        <td align="center"></td>
+        <td>Application will have unit test for some methods.</td>
+    </tr>
 </tbody>
 </table>
 
